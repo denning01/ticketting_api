@@ -1,0 +1,221 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Ticket Tier API",
+    "description": "Complete collection for the Ticket Tier management API. Import into Postman and set the `base_url` and `token` variables before running.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000/api",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "YOUR_SANCTUM_TOKEN_HERE",
+      "type": "string"
+    },
+    {
+      "key": "ticket_tier_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "key": "event_id",
+      "value": "1",
+      "type": "string"
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "Ticket Tiers",
+      "item": [
+        {
+          "name": "List Ticket Tiers",
+          "request": {
+            "method": "GET",
+            "header": [
+              {"key": "Accept", "value": "application/json"}
+            ],
+            "url": {
+              "raw": "{{base_url}}/ticket-tiers?filter[channel]=online&filter[event_id]={{event_id}}&sort=-created_at&include=event&per_page=15",
+              "host": ["{{base_url}}"],
+              "path": ["ticket-tiers"],
+              "query": [
+                {"key": "filter[channel]", "value": "online", "disabled": true},
+                {"key": "filter[event_id]", "value": "{{event_id}}", "disabled": true},
+                {"key": "filter[status]", "value": "draft", "disabled": true},
+                {"key": "sort", "value": "-created_at", "disabled": false},
+                {"key": "include", "value": "event", "disabled": true},
+                {"key": "per_page", "value": "15", "disabled": false}
+              ]
+            },
+            "description": "Retrieve a paginated list of ticket tiers. Supports filtering by channel, event_id, status; sorting by name, price_cents, quantity, created_at; and including the event relationship."
+          },
+          "response": [
+            {
+              "name": "200 OK — Paginated list",
+              "status": "OK",
+              "code": 200,
+              "body": "{\n  \"data\": [\n    {\n      \"id\": 1,\n      \"event_id\": 1,\n      \"name\": \"General Admission\",\n      \"description\": \"Standard entry tier.\",\n      \"price_cents\": 5000,\n      \"quantity\": 200,\n      \"channel\": \"online\",\n      \"status\": \"draft\",\n      \"published_at\": null,\n      \"created_at\": \"2024-01-01T00:00:00+00:00\",\n      \"updated_at\": \"2024-01-01T00:00:00+00:00\"\n    }\n  ],\n  \"links\": { \"first\": \"...\", \"last\": \"...\", \"prev\": null, \"next\": null },\n  \"meta\": { \"current_page\": 1, \"last_page\": 1, \"per_page\": 15, \"total\": 1 }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Create Ticket Tier",
+          "request": {
+            "method": "POST",
+            "header": [
+              {"key": "Accept", "value": "application/json"},
+              {"key": "Content-Type", "value": "application/json"}
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"event_id\": {{event_id}},\n  \"name\": \"General Admission\",\n  \"description\": \"Standard entry for the event.\",\n  \"price_cents\": 5000,\n  \"quantity\": 200,\n  \"channel\": \"online\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/ticket-tiers",
+              "host": ["{{base_url}}"],
+              "path": ["ticket-tiers"]
+            },
+            "description": "Create a new ticket tier. The tier is always created in `draft` status. Channel must be one of: online, offline, partner."
+          },
+          "response": [
+            {
+              "name": "201 Created",
+              "status": "Created",
+              "code": 201,
+              "body": "{\n  \"success\": true,\n  \"message\": \"Ticket tier created successfully.\",\n  \"data\": {\n    \"id\": 1,\n    \"event_id\": 1,\n    \"name\": \"General Admission\",\n    \"description\": \"Standard entry for the event.\",\n    \"price_cents\": 5000,\n    \"quantity\": 200,\n    \"channel\": \"online\",\n    \"status\": \"draft\",\n    \"published_at\": null,\n    \"created_at\": \"2024-01-01T00:00:00+00:00\",\n    \"updated_at\": \"2024-01-01T00:00:00+00:00\"\n  }\n}"
+            },
+            {
+              "name": "422 Validation Error",
+              "status": "Unprocessable Entity",
+              "code": 422,
+              "body": "{\n  \"success\": false,\n  \"message\": \"The name has already been taken.\",\n  \"errors\": {\n    \"name\": [\"A ticket tier with this name already exists for the selected event.\"]\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Show Ticket Tier",
+          "request": {
+            "method": "GET",
+            "header": [
+              {"key": "Accept", "value": "application/json"}
+            ],
+            "url": {
+              "raw": "{{base_url}}/ticket-tiers/{{ticket_tier_id}}",
+              "host": ["{{base_url}}"],
+              "path": ["ticket-tiers", "{{ticket_tier_id}}"]
+            },
+            "description": "Retrieve a single ticket tier by ID. The event relationship is eager-loaded."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "status": "OK",
+              "code": 200,
+              "body": "{\n  \"data\": {\n    \"id\": 1,\n    \"event_id\": 1,\n    \"name\": \"General Admission\",\n    \"description\": \"Standard entry for the event.\",\n    \"price_cents\": 5000,\n    \"quantity\": 200,\n    \"channel\": \"online\",\n    \"status\": \"draft\",\n    \"published_at\": null,\n    \"created_at\": \"2024-01-01T00:00:00+00:00\",\n    \"updated_at\": \"2024-01-01T00:00:00+00:00\",\n    \"event\": {\n      \"id\": 1,\n      \"name\": \"Acme Conference\",\n      \"slug\": \"acme-conference\"\n    }\n  }\n}"
+            },
+            {
+              "name": "404 Not Found",
+              "status": "Not Found",
+              "code": 404,
+              "body": "{\n  \"success\": false,\n  \"message\": \"The requested resource could not be found.\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Ticket Tier",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {"key": "Accept", "value": "application/json"},
+              {"key": "Content-Type", "value": "application/json"}
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"price_cents\": 7500,\n  \"quantity\": 150,\n  \"channel\": \"offline\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/ticket-tiers/{{ticket_tier_id}}",
+              "host": ["{{base_url}}"],
+              "path": ["ticket-tiers", "{{ticket_tier_id}}"]
+            },
+            "description": "Partially update a ticket tier. Only the fields provided in the body are updated. All fields are optional."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "status": "OK",
+              "code": 200,
+              "body": "{\n  \"success\": true,\n  \"message\": \"Ticket tier updated successfully.\",\n  \"data\": {\n    \"id\": 1,\n    \"price_cents\": 7500,\n    \"quantity\": 150,\n    \"channel\": \"offline\",\n    \"status\": \"draft\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete Ticket Tier",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {"key": "Accept", "value": "application/json"}
+            ],
+            "url": {
+              "raw": "{{base_url}}/ticket-tiers/{{ticket_tier_id}}",
+              "host": ["{{base_url}}"],
+              "path": ["ticket-tiers", "{{ticket_tier_id}}"]
+            },
+            "description": "Soft-delete a ticket tier. The record is retained in the database with a deleted_at timestamp and excluded from future queries."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "status": "OK",
+              "code": 200,
+              "body": "{\n  \"success\": true,\n  \"message\": \"Ticket tier deleted successfully.\",\n  \"data\": null\n}"
+            }
+          ]
+        },
+        {
+          "name": "Publish Ticket Tier",
+          "request": {
+            "method": "POST",
+            "header": [
+              {"key": "Accept", "value": "application/json"}
+            ],
+            "url": {
+              "raw": "{{base_url}}/ticket-tiers/{{ticket_tier_id}}/publish",
+              "host": ["{{base_url}}"],
+              "path": ["ticket-tiers", "{{ticket_tier_id}}", "publish"]
+            },
+            "description": "Transition a ticket tier from draft to published. Sets published_at to the current timestamp. Returns 422 if the tier is already published."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "status": "OK",
+              "code": 200,
+              "body": "{\n  \"success\": true,\n  \"message\": \"Ticket tier published successfully.\",\n  \"data\": {\n    \"id\": 1,\n    \"status\": \"published\",\n    \"published_at\": \"2024-01-15T12:00:00+00:00\"\n  }\n}"
+            },
+            {
+              "name": "422 Already Published",
+              "status": "Unprocessable Entity",
+              "code": 422,
+              "body": "{\n  \"success\": false,\n  \"message\": \"The status field is invalid.\",\n  \"errors\": {\n    \"status\": [\"This ticket tier has already been published.\"]\n  }\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

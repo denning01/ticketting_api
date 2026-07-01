@@ -1,0 +1,202 @@
+[2026-07-01 09:21:48] laravel.EMERGENCY: Unable to create configured logger. Using emergency logger. {"exception":"[object] (InvalidArgumentException(code: 0): Log [] is not defined. at /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Log/LogManager.php:212)
+[stacktrace]
+#0 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(137): Illuminate\\Log\\LogManager->resolve()
+#1 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(124): Illuminate\\Log\\LogManager->get()
+#2 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(681): Illuminate\\Log\\LogManager->driver()
+#3 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(317): Illuminate\\Log\\LogManager->error()
+#4 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(278): Illuminate\\Foundation\\Exceptions\\Handler->reportThrowable()
+#5 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(523): Illuminate\\Foundation\\Exceptions\\Handler->report()
+#6 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(203): Illuminate\\Foundation\\Console\\Kernel->reportException()
+#7 /home/denning/Downloads/ticket-tier-api/artisan(24): Illuminate\\Foundation\\Console\\Kernel->handle()
+#8 {main}
+"} 
+[2026-07-01 09:21:48] laravel.ERROR: Class "Spatie\LaravelData\Support\Validation\ValidationStrategy" not found {"exception":"[object] (Error(code: 0): Class \"Spatie\\LaravelData\\Support\\Validation\\ValidationStrategy\" not found at /home/denning/Downloads/ticket-tier-api/config/data.php:38)
+[stacktrace]
+#0 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/LoadConfiguration.php(70): require()
+#1 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/LoadConfiguration.php(39): Illuminate\\Foundation\\Bootstrap\\LoadConfiguration->loadConfigurationFiles()
+#2 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(286): Illuminate\\Foundation\\Bootstrap\\LoadConfiguration->bootstrap()
+#3 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(447): Illuminate\\Foundation\\Application->bootstrapWith()
+#4 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(199): Illuminate\\Foundation\\Console\\Kernel->bootstrap()
+#5 /home/denning/Downloads/ticket-tier-api/artisan(24): Illuminate\\Foundation\\Console\\Kernel->handle()
+#6 {main}
+"} 
+[2026-07-01 09:23:04] production.ERROR: Method Illuminate\Foundation\Console\ClosureCommand::hourly does not exist. {"exception":"[object] (BadMethodCallException(code: 0): Method Illuminate\\Foundation\\Console\\ClosureCommand::hourly does not exist. at /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112)
+[stacktrace]
+#0 /home/denning/Downloads/ticket-tier-api/routes/console.php(8): Illuminate\\Console\\Command->__call()
+#1 /home/denning/Downloads/ticket-tier-api/app/Console/Kernel.php(19): require('...')
+#2 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(453): App\\Console\\Kernel->commands()
+#3 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(199): Illuminate\\Foundation\\Console\\Kernel->bootstrap()
+#4 /home/denning/Downloads/ticket-tier-api/artisan(24): Illuminate\\Foundation\\Console\\Kernel->handle()
+#5 {main}
+"} 
+[2026-07-01 09:27:37] production.ERROR: View path not found. {"exception":"[object] (RuntimeException(code: 0): View path not found. at /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/ViewClearCommand.php:59)
+[stacktrace]
+#0 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate\\Foundation\\Console\\ViewClearCommand->handle()
+#1 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/Util.php(41): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#2 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(93): Illuminate\\Container\\Util::unwrapIfClosure()
+#3 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#4 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/Container.php(662): Illuminate\\Container\\BoundMethod::call()
+#5 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate\\Container\\Container->call()
+#6 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Command/Command.php(326): Illuminate\\Console\\Command->execute()
+#7 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony\\Component\\Console\\Command\\Command->run()
+#8 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Concerns/CallsCommands.php(67): Illuminate\\Console\\Command->run()
+#9 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Concerns/CallsCommands.php(40): Illuminate\\Console\\Command->runCommand()
+#10 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/OptimizeClearCommand.php(36): Illuminate\\Console\\Command->callSilent()
+#11 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/View/Components/Task.php(37): Illuminate\\Foundation\\Console\\OptimizeClearCommand->Illuminate\\Foundation\\Console\\{closure}()
+#12 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/View/Components/Factory.php(58): Illuminate\\Console\\View\\Components\\Task->render()
+#13 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/OptimizeClearCommand.php(41): Illuminate\\Console\\View\\Components\\Factory->__call()
+#14 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(240): Illuminate\\Foundation\\Console\\OptimizeClearCommand->Illuminate\\Foundation\\Console\\{closure}()
+#15 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/OptimizeClearCommand.php(41): Illuminate\\Support\\Collection->each()
+#16 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate\\Foundation\\Console\\OptimizeClearCommand->handle()
+#17 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/Util.php(41): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#18 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(93): Illuminate\\Container\\Util::unwrapIfClosure()
+#19 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#20 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/Container.php(662): Illuminate\\Container\\BoundMethod::call()
+#21 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate\\Container\\Container->call()
+#22 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Command/Command.php(326): Illuminate\\Console\\Command->execute()
+#23 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony\\Component\\Console\\Command\\Command->run()
+#24 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(1121): Illuminate\\Console\\Command->run()
+#25 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(324): Symfony\\Component\\Console\\Application->doRunCommand()
+#26 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(175): Symfony\\Component\\Console\\Application->doRun()
+#27 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#28 /home/denning/Downloads/ticket-tier-api/artisan(24): Illuminate\\Foundation\\Console\\Kernel->handle()
+#29 {main}
+"} 
+[2026-07-01 09:32:43] production.ERROR: SQLSTATE[HY000] [2002] Connection refused (Connection: mysql, SQL: select table_name as `name`, (data_length + index_length) as `size`, table_comment as `comment`, engine as `engine`, table_collation as `collation` from information_schema.tables where table_schema = 'forge' and table_type in ('BASE TABLE', 'SYSTEM VERSIONED') order by table_name) {"exception":"[object] (Illuminate\\Database\\QueryException(code: 2002): SQLSTATE[HY000] [2002] Connection refused (Connection: mysql, SQL: select table_name as `name`, (data_length + index_length) as `size`, table_comment as `comment`, engine as `engine`, table_collation as `collation` from information_schema.tables where table_schema = 'forge' and table_type in ('BASE TABLE', 'SYSTEM VERSIONED') order by table_name) at /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php:829)
+[stacktrace]
+#0 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(983): Illuminate\\Database\\Connection->runQueryCallback()
+#1 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(962): Illuminate\\Database\\Connection->tryAgainIfCausedByLostConnection()
+#2 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(785): Illuminate\\Database\\Connection->handleQueryException()
+#3 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(414): Illuminate\\Database\\Connection->run()
+#4 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(401): Illuminate\\Database\\Connection->select()
+#5 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Schema/MySqlBuilder.php(41): Illuminate\\Database\\Connection->selectFromWriteConnection()
+#6 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(165): Illuminate\\Database\\Schema\\MySqlBuilder->getTables()
+#7 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Migrations/DatabaseMigrationRepository.php(184): Illuminate\\Database\\Schema\\Builder->hasTable()
+#8 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(727): Illuminate\\Database\\Migrations\\DatabaseMigrationRepository->repositoryExists()
+#9 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(140): Illuminate\\Database\\Migrations\\Migrator->repositoryExists()
+#10 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Support/helpers.php(261): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->Illuminate\\Database\\Console\\Migrations\\{closure}()
+#11 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(140): retry()
+#12 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(116): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->repositoryExists()
+#13 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(84): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->prepareDatabase()
+#14 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(641): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->Illuminate\\Database\\Console\\Migrations\\{closure}()
+#15 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(83): Illuminate\\Database\\Migrations\\Migrator->usingConnection()
+#16 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->handle()
+#17 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/Util.php(41): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#18 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(93): Illuminate\\Container\\Util::unwrapIfClosure()
+#19 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#20 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/Container.php(662): Illuminate\\Container\\BoundMethod::call()
+#21 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate\\Container\\Container->call()
+#22 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Command/Command.php(326): Illuminate\\Console\\Command->execute()
+#23 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony\\Component\\Console\\Command\\Command->run()
+#24 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(1121): Illuminate\\Console\\Command->run()
+#25 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(324): Symfony\\Component\\Console\\Application->doRunCommand()
+#26 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(175): Symfony\\Component\\Console\\Application->doRun()
+#27 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#28 /home/denning/Downloads/ticket-tier-api/artisan(24): Illuminate\\Foundation\\Console\\Kernel->handle()
+#29 {main}
+
+[previous exception] [object] (PDOException(code: 2002): SQLSTATE[HY000] [2002] Connection refused at /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php:65)
+[stacktrace]
+#0 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(65): PDO->__construct()
+#1 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(83): Illuminate\\Database\\Connectors\\Connector->createPdoConnection()
+#2 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(48): Illuminate\\Database\\Connectors\\Connector->tryAgainIfCausedByLostConnection()
+#3 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php(24): Illuminate\\Database\\Connectors\\Connector->createConnection()
+#4 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connectors/ConnectionFactory.php(184): Illuminate\\Database\\Connectors\\MySqlConnector->connect()
+#5 [internal function]: Illuminate\\Database\\Connectors\\ConnectionFactory->Illuminate\\Database\\Connectors\\{closure}()
+#6 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1339): call_user_func()
+#7 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(528): Illuminate\\Database\\Connection->getPdo()
+#8 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(423): Illuminate\\Database\\Connection->getPdoForSelect()
+#9 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(816): Illuminate\\Database\\Connection->Illuminate\\Database\\{closure}()
+#10 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(983): Illuminate\\Database\\Connection->runQueryCallback()
+#11 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(962): Illuminate\\Database\\Connection->tryAgainIfCausedByLostConnection()
+#12 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(785): Illuminate\\Database\\Connection->handleQueryException()
+#13 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(414): Illuminate\\Database\\Connection->run()
+#14 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Connection.php(401): Illuminate\\Database\\Connection->select()
+#15 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Schema/MySqlBuilder.php(41): Illuminate\\Database\\Connection->selectFromWriteConnection()
+#16 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(165): Illuminate\\Database\\Schema\\MySqlBuilder->getTables()
+#17 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Migrations/DatabaseMigrationRepository.php(184): Illuminate\\Database\\Schema\\Builder->hasTable()
+#18 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(727): Illuminate\\Database\\Migrations\\DatabaseMigrationRepository->repositoryExists()
+#19 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(140): Illuminate\\Database\\Migrations\\Migrator->repositoryExists()
+#20 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Support/helpers.php(261): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->Illuminate\\Database\\Console\\Migrations\\{closure}()
+#21 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(140): retry()
+#22 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(116): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->repositoryExists()
+#23 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(84): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->prepareDatabase()
+#24 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(641): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->Illuminate\\Database\\Console\\Migrations\\{closure}()
+#25 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(83): Illuminate\\Database\\Migrations\\Migrator->usingConnection()
+#26 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->handle()
+#27 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/Util.php(41): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#28 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(93): Illuminate\\Container\\Util::unwrapIfClosure()
+#29 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#30 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/Container.php(662): Illuminate\\Container\\BoundMethod::call()
+#31 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate\\Container\\Container->call()
+#32 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Command/Command.php(326): Illuminate\\Console\\Command->execute()
+#33 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony\\Component\\Console\\Command\\Command->run()
+#34 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(1121): Illuminate\\Console\\Command->run()
+#35 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(324): Symfony\\Component\\Console\\Application->doRunCommand()
+#36 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(175): Symfony\\Component\\Console\\Application->doRun()
+#37 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#38 /home/denning/Downloads/ticket-tier-api/artisan(24): Illuminate\\Foundation\\Console\\Kernel->handle()
+#39 {main}
+"} 
+[2026-07-01 09:39:25] local.ERROR: Database connection [pgsql] not configured. {"exception":"[object] (InvalidArgumentException(code: 0): Database connection [pgsql] not configured. at /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php:196)
+[stacktrace]
+#0 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php(159): Illuminate\\Database\\DatabaseManager->configuration()
+#1 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php(101): Illuminate\\Database\\DatabaseManager->makeConnection()
+#2 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Migrations/DatabaseMigrationRepository.php(226): Illuminate\\Database\\DatabaseManager->connection()
+#3 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Migrations/DatabaseMigrationRepository.php(182): Illuminate\\Database\\Migrations\\DatabaseMigrationRepository->getConnection()
+#4 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(727): Illuminate\\Database\\Migrations\\DatabaseMigrationRepository->repositoryExists()
+#5 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(140): Illuminate\\Database\\Migrations\\Migrator->repositoryExists()
+#6 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Support/helpers.php(261): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->Illuminate\\Database\\Console\\Migrations\\{closure}()
+#7 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(140): retry()
+#8 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(116): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->repositoryExists()
+#9 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(84): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->prepareDatabase()
+#10 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(641): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->Illuminate\\Database\\Console\\Migrations\\{closure}()
+#11 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(83): Illuminate\\Database\\Migrations\\Migrator->usingConnection()
+#12 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate\\Database\\Console\\Migrations\\MigrateCommand->handle()
+#13 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/Util.php(41): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#14 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(93): Illuminate\\Container\\Util::unwrapIfClosure()
+#15 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#16 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Container/Container.php(662): Illuminate\\Container\\BoundMethod::call()
+#17 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate\\Container\\Container->call()
+#18 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Command/Command.php(326): Illuminate\\Console\\Command->execute()
+#19 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony\\Component\\Console\\Command\\Command->run()
+#20 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(1121): Illuminate\\Console\\Command->run()
+#21 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(324): Symfony\\Component\\Console\\Application->doRunCommand()
+#22 /home/denning/Downloads/ticket-tier-api/vendor/symfony/console/Application.php(175): Symfony\\Component\\Console\\Application->doRun()
+#23 /home/denning/Downloads/ticket-tier-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#24 /home/denning/Downloads/ticket-tier-api/artisan(24): Illuminate\\Foundation\\Console\\Kernel->handle()
+#25 {main}
+"} 
+[2026-07-01 09:49:44] testing.ERROR: Declaration of App\Http\Resources\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\Http\Resources\ResponseEnvelope must be compatible with Illuminate\Http\Resources\Json\JsonResource::make(...$parameters) {"userId":1,"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Declaration of App\\Http\\Resources\\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\\Http\\Resources\\ResponseEnvelope must be compatible with Illuminate\\Http\\Resources\\Json\\JsonResource::make(...$parameters) at /home/denning/Downloads/ticket-tier-api/app/Http/Resources/ResponseEnvelope.php:28)
+[stacktrace]
+#0 {main}
+"} 
+[2026-07-01 09:49:44] testing.ERROR: Declaration of App\Http\Resources\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\Http\Resources\ResponseEnvelope must be compatible with Illuminate\Http\Resources\Json\JsonResource::make(...$parameters) {"userId":1,"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Declaration of App\\Http\\Resources\\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\\Http\\Resources\\ResponseEnvelope must be compatible with Illuminate\\Http\\Resources\\Json\\JsonResource::make(...$parameters) at /home/denning/Downloads/ticket-tier-api/app/Http/Resources/ResponseEnvelope.php:28)
+[stacktrace]
+#0 {main}
+"} 
+[2026-07-01 09:49:44] testing.ERROR: Declaration of App\Http\Resources\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\Http\Resources\ResponseEnvelope must be compatible with Illuminate\Http\Resources\Json\JsonResource::make(...$parameters) {"userId":1,"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Declaration of App\\Http\\Resources\\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\\Http\\Resources\\ResponseEnvelope must be compatible with Illuminate\\Http\\Resources\\Json\\JsonResource::make(...$parameters) at /home/denning/Downloads/ticket-tier-api/app/Http/Resources/ResponseEnvelope.php:28)
+[stacktrace]
+#0 {main}
+"} 
+[2026-07-01 09:49:44] testing.ERROR: Declaration of App\Http\Resources\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\Http\Resources\ResponseEnvelope must be compatible with Illuminate\Http\Resources\Json\JsonResource::make(...$parameters) {"userId":1,"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Declaration of App\\Http\\Resources\\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\\Http\\Resources\\ResponseEnvelope must be compatible with Illuminate\\Http\\Resources\\Json\\JsonResource::make(...$parameters) at /home/denning/Downloads/ticket-tier-api/app/Http/Resources/ResponseEnvelope.php:28)
+[stacktrace]
+#0 {main}
+"} 
+[2026-07-01 09:49:44] testing.ERROR: Declaration of App\Http\Resources\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\Http\Resources\ResponseEnvelope must be compatible with Illuminate\Http\Resources\Json\JsonResource::make(...$parameters) {"userId":1,"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Declaration of App\\Http\\Resources\\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\\Http\\Resources\\ResponseEnvelope must be compatible with Illuminate\\Http\\Resources\\Json\\JsonResource::make(...$parameters) at /home/denning/Downloads/ticket-tier-api/app/Http/Resources/ResponseEnvelope.php:28)
+[stacktrace]
+#0 {main}
+"} 
+[2026-07-01 09:49:44] testing.ERROR: Declaration of App\Http\Resources\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\Http\Resources\ResponseEnvelope must be compatible with Illuminate\Http\Resources\Json\JsonResource::make(...$parameters) {"userId":1,"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Declaration of App\\Http\\Resources\\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\\Http\\Resources\\ResponseEnvelope must be compatible with Illuminate\\Http\\Resources\\Json\\JsonResource::make(...$parameters) at /home/denning/Downloads/ticket-tier-api/app/Http/Resources/ResponseEnvelope.php:28)
+[stacktrace]
+#0 {main}
+"} 
+[2026-07-01 09:49:44] testing.ERROR: Declaration of App\Http\Resources\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\Http\Resources\ResponseEnvelope must be compatible with Illuminate\Http\Resources\Json\JsonResource::make(...$parameters) {"userId":1,"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Declaration of App\\Http\\Resources\\ResponseEnvelope::make(mixed $payload = null, string $message = '', bool $success = true): App\\Http\\Resources\\ResponseEnvelope must be compatible with Illuminate\\Http\\Resources\\Json\\JsonResource::make(...$parameters) at /home/denning/Downloads/ticket-tier-api/app/Http/Resources/ResponseEnvelope.php:28)
+[stacktrace]
+#0 {main}
+"} 
+[2026-07-01 09:56:43] testing.ERROR: Failed to create ticket tier {"message":"SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: ticket_tiers.event_id, ticket_tiers.name (Connection: sqlite, SQL: insert into \"ticket_tiers\" (\"event_id\", \"name\", \"description\", \"price_cents\", \"quantity\", \"channel\", \"status\", \"updated_at\", \"created_at\") values (1, Early Bird, ?, 1500, 100, online, draft, 2026-07-01 09:56:43, 2026-07-01 09:56:43))","event_id":1} 
+[2026-07-01 09:56:43] testing.ERROR: Failed to update ticket tier {"message":"SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: ticket_tiers.event_id, ticket_tiers.name (Connection: sqlite, SQL: update \"ticket_tiers\" set \"name\" = Silver Pass, \"updated_at\" = 2026-07-01 09:56:43 where \"id\" = 2)","ticket_tier_id":2} 
+[2026-07-01 09:56:44] testing.ERROR: Failed to update ticket tier {"message":"SQLSTATE[23000]: Integrity constraint violation: 19 CHECK constraint failed: channel (Connection: sqlite, SQL: update \"ticket_tiers\" set \"channel\" = unknown, \"updated_at\" = 2026-07-01 09:56:44 where \"id\" = 1)","ticket_tier_id":1} 
+[2026-07-01 09:57:23] testing.ERROR: Failed to update ticket tier {"message":"SQLSTATE[23000]: Integrity constraint violation: 19 CHECK constraint failed: channel (Connection: sqlite, SQL: update \"ticket_tiers\" set \"channel\" = unknown, \"updated_at\" = 2026-07-01 09:57:23 where \"id\" = 1)","ticket_tier_id":1} 
+[2026-07-01 10:01:42] testing.ERROR: Failed to update ticket tier {"message":"SQLSTATE[23000]: Integrity constraint violation: 19 CHECK constraint failed: channel (Connection: sqlite, SQL: update \"ticket_tiers\" set \"channel\" = unknown, \"updated_at\" = 2026-07-01 10:01:42 where \"id\" = 1)","ticket_tier_id":1} 
